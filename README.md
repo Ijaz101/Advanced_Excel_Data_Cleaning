@@ -61,6 +61,8 @@ All email addresses followed a consistent lowercase format.
 
 ![Email Standardization](Screenshots/email_standardization.png)
 
+
+
 ### 3. Standardized Phone Numbers
 
 **Issue Identified:**
@@ -79,7 +81,29 @@ Phone numbers were transformed into a consistent format, improving data consiste
 
 ![Phone Number Standardization](Screenshots/phone_standardization.png)
 
-### 4. Cleaned and Standardized City Names
+### 4. Standardized State Names
+
+**Issue Identified:**
+
+The state column contained full state names, which resulted in inconsistent formatting compared to the standard two-letter state abbreviations commonly used in location datasets.
+
+Action Taken:
+
+Created a Conditional Column in Power Query to convert full state names into their corresponding two-letter abbreviations.
+
+Used conditional if-else statements to map state names to their standardized abbreviations.
+
+Standardized values such as Florida to FL, California to CA, New York to NY, and Texas to TX.
+
+Retained the original values for any states not included in the specified conditions.
+
+Result:
+
+State names were converted into a consistent two-letter abbreviation format, improving location data consistency and making the dataset easier to analyze.
+
+
+
+### 5. Cleaned and Standardized City Names
 
 **Issue Identified:**
 
