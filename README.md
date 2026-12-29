@@ -85,21 +85,62 @@ Phone numbers were transformed into a consistent format, improving data consiste
 
 **Issue Identified:**
 
-The state column contained full state names, which resulted in inconsistent formatting compared to the standard two-letter state abbreviations commonly used in location datasets.
+The state column contained inconsistent values, including full state names and their corresponding two-letter abbreviations. This resulted in 55 distinct values in the column, making the location data inconsistent and difficult to analyze.
 
 Action Taken:
 
-Created a Conditional Column in Power Query to convert full state names into their corresponding two-letter abbreviations.
+Reviewed the distinct values in the state column and identified inconsistencies.
 
-Used conditional if-else statements to map state names to their standardized abbreviations.
+Created a Custom Column in Power Query to standardize full state names into their corresponding two-letter state abbreviations.
 
-Standardized values such as Florida to FL, California to CA, New York to NY, and Texas to TX.
+Used conditional if-else statements in Power Query (M language) to map each full state name to its standard abbreviation.
 
-Retained the original values for any states not included in the specified conditions.
+Standardized values such as Arizona to AZ, California to CA, Florida to FL, New York to NY, and Texas to TX.
+
+Retained the original value for entries that did not match any of the specified conditions.
+
+Power Query M Code:
+
+if [state] = "Arizona" then "AZ"
+else if [state] = "California" then "CA"
+else if [state] = "Colorado" then "CO"
+else if [state] = "Connecticut" then "CT"
+else if [state] = "Florida" then "FL"
+else if [state] = "Georgia" then "GA"
+else if [state] = "Illinois" then "IL"
+else if [state] = "Indiana" then "IN"
+else if [state] = "Kentucky" then "KY"
+else if [state] = "Louisiana" then "LA"
+else if [state] = "Massachusetts" then "MA"
+else if [state] = "Michigan" then "MI"
+else if [state] = "Minnesota" then "MN"
+else if [state] = "Missouri" then "MO"
+else if [state] = "North Carolina" then "NC"
+else if [state] = "Nebraska" then "NE"
+else if [state] = "Nevada" then "NV"
+else if [state] = "New Jersey" then "NJ"
+else if [state] = "New York" then "NY"
+else if [state] = "Ohio" then "OH"
+else if [state] = "Oregon" then "OR"
+else if [state] = "Pennsylvania" then "PA"
+else if [state] = "Rhode Island" then "RI"
+else if [state] = "Tennessee" then "TN"
+else if [state] = "Texas" then "TX"
+else if [state] = "Utah" then "UT"
+else if [state] = "Virginia" then "VA"
+else if [state] = "Washington" then "WA"
+else if [state] = "Wisconsin" then "WI"
+else [state]
 
 Result:
 
-State names were converted into a consistent two-letter abbreviation format, improving location data consistency and making the dataset easier to analyze.
+Reduced the number of distinct state values from 55 to 29.
+
+Standardized full state names into consistent two-letter abbreviations.
+
+Improved location data consistency and reduced unnecessary variations.
+
+Made the state column more suitable for grouping, filtering, and further analysis.
 
 
 
