@@ -104,7 +104,7 @@ Retained the original value for entries that did not match any of the specified 
 
 Power Query M Code:
 
-![State Standardization](images/State_Name_Standardized.png)
+![State Name Standardization](images/State_Name_Standardized.png)
 
 Result:
 
