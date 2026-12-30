@@ -59,7 +59,7 @@ The email column contained inconsistent capitalization, with some email addresse
 
 All email addresses followed a consistent lowercase format.
 
-![Email Standardization](images/E-mail_Standardization.png)
+![Email Standardization](images/E-mail_Standardized.png)
 
 
 
@@ -70,16 +70,19 @@ All email addresses followed a consistent lowercase format.
 The phone column contained inconsistent formatting. Some phone numbers included country codes in parentheses, while others did not. This resulted in multiple formats within the same column.
 
 **Action Taken:**
-
 - Reviewed the inconsistent phone number formats.
 - Standardized the phone numbers into one consistent format.
 - Ensured that the formatting was uniform across the column.
+
+Power Query M Code
+
+![Phone Number Standardization](images/Phone_Number_Standardized.png)
 
 **Result:**
 
 Phone numbers were transformed into a consistent format, improving data consistency and readability.
 
-![Phone Number Standardization](images/Phone_Number_Standardized.png)
+
 
 ### 4. Standardized State Names
 
