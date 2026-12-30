@@ -59,7 +59,7 @@ The email column contained inconsistent capitalization, with some email addresse
 
 All email addresses followed a consistent lowercase format.
 
-![Email Standardization](Screenshots/email_standardization.png)
+![Email Standardization](images/E-mail_Standardization.png)
 
 
 
@@ -79,7 +79,7 @@ The phone column contained inconsistent formatting. Some phone numbers included 
 
 Phone numbers were transformed into a consistent format, improving data consistency and readability.
 
-![Phone Number Standardization](Screenshots/phone_standardization.png)
+![Phone Number Standardization](images/Phone_Number_Standardized.png)
 
 ### 4. Standardized State Names
 
@@ -101,36 +101,7 @@ Retained the original value for entries that did not match any of the specified 
 
 Power Query M Code:
 
-if [state] = "Arizona" then "AZ"
-else if [state] = "California" then "CA"
-else if [state] = "Colorado" then "CO"
-else if [state] = "Connecticut" then "CT"
-else if [state] = "Florida" then "FL"
-else if [state] = "Georgia" then "GA"
-else if [state] = "Illinois" then "IL"
-else if [state] = "Indiana" then "IN"
-else if [state] = "Kentucky" then "KY"
-else if [state] = "Louisiana" then "LA"
-else if [state] = "Massachusetts" then "MA"
-else if [state] = "Michigan" then "MI"
-else if [state] = "Minnesota" then "MN"
-else if [state] = "Missouri" then "MO"
-else if [state] = "North Carolina" then "NC"
-else if [state] = "Nebraska" then "NE"
-else if [state] = "Nevada" then "NV"
-else if [state] = "New Jersey" then "NJ"
-else if [state] = "New York" then "NY"
-else if [state] = "Ohio" then "OH"
-else if [state] = "Oregon" then "OR"
-else if [state] = "Pennsylvania" then "PA"
-else if [state] = "Rhode Island" then "RI"
-else if [state] = "Tennessee" then "TN"
-else if [state] = "Texas" then "TX"
-else if [state] = "Utah" then "UT"
-else if [state] = "Virginia" then "VA"
-else if [state] = "Washington" then "WA"
-else if [state] = "Wisconsin" then "WI"
-else [state]
+![State Standardization](images/State_Name_Standardized.png)
 
 Result:
 
